@@ -1,0 +1,8 @@
+name = "jarvis-ai-brain"
+main = "src/index.js"
+compatibility_date = "2026-12-15"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "jarvis-chat-history"
+database_id = "88d6d396-2c53-483e-8d80-4c89310daaae"
